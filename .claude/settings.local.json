@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:admin-api.docs.keitaro.io)",
+      "WebFetch(domain:admin.dicebet.info)",
+      "WebSearch"
+    ]
+  }
+}
